@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Workflow"
+  short_description: "Assess research ideas and design fair, falsifiable experiments"
+  default_prompt: "Use $research-idea-scout to assess prior work and improvements for my research question and constraints, select baselines, design falsifiable experiments, and identify evidence for continuing or stopping."
